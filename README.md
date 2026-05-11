@@ -3,8 +3,7 @@
 Welcome to the official repository for Bcipep, a comprehensive and manually curated database of experimentally determined linear B-cell epitopes of varying immunogenicity. This resource is designed to support researchers in peptide-based vaccine design, disease diagnosis, allergy research, and computational immunology.
 
 Web Server: https://webs.iiitd.edu.in/raghava/bcipep/
-Mirror Site: http://bioinformatics.uams.edu/mirror/bcipep/
-SRS Version: http://srs.ebi.ac.uk/srs6bin/cgbin/wgetz?-page+LibInfo+-lib+BCIPEP
+Zenodo: https://doi.org/10.5281/zenodo.20117401
 
 ## Citation
 
