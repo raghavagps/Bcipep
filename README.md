@@ -126,9 +126,8 @@ The database was built using **PostgreSQL** as the relational database managemen
 ## Contact & Authors
 
 Prof. Gajendra P. S. Raghava
-Email: raghava@iiitd.ac.in
+Email: raghava@iiitd.ac.in ,
 raghava@imtech.res.in
-https://webs.iiitd.edu.in/raghava
 
 
 ## License
